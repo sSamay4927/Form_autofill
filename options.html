@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Formwise profile</title><link rel="stylesheet" href="options.css"></head>
+<body>
+  <main>
+    <p class="eyebrow">FORMWISE / PROFILE</p><h1>Your details, in one place.</h1><p class="intro">Keep this information local, then let Formwise recognize the right fields on every site.</p>
+    <form id="profile-form">
+      <div class="grid">
+        <label>First name<input name="firstName" autocomplete="given-name"></label><label>Last name<input name="lastName" autocomplete="family-name"></label>
+        <label>Full name<input name="fullName" autocomplete="name"></label><label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Primary phone<input name="phone" type="tel" autocomplete="tel"></label><label>Second phone<input name="phoneSecondary" type="tel"></label>
+        <label>Company<input name="company" autocomplete="organization"></label><label>College / institute<input name="college"></label>
+        <label>Job title<input name="jobTitle"></label><label>Website<input name="website" type="url"></label>
+        <label class="wide">Address<input name="address" autocomplete="street-address"></label>
+        <label>City<input name="city" autocomplete="address-level2"></label><label>State / region<input name="state" autocomplete="address-level1"></label>
+        <label>Home city<input name="homeCity"></label><label>Home state<input name="homeState"></label>
+        <label>Postal code<input name="zip" autocomplete="postal-code"></label><label>Country<input name="country" autocomplete="country-name"></label>
+        <label>LinkedIn<input name="linkedin" type="url"></label><label>GitHub<input name="github" type="url"></label>
+        <label>Codeforces<input name="codeforces" type="url"></label><label>LeetCode<input name="leetcode" type="url"></label>
+        <label>Degree<input name="degree"></label><label>Major / Branch<input name="major"></label>
+        <label>University<input name="university"></label>
+        <label>College start year<input name="collegeStartYear"></label><label>Enrollment date<input name="enrollmentDate"></label>
+        <label>Current year<input name="currentYear"></label><label>Currently attending<input name="currentlyAttending"></label>
+        <label>Graduation year<input name="graduationYear"></label>
+        <label>Class X passing year<input name="class10Year"></label><label>Class XII passing year<input name="class12Year"></label>
+        <label>Class X percentage<input name="class10Percentage"></label><label>Class XII percentage<input name="class12Percentage"></label>
+        <label>CGPA<input name="cgpa"></label>
+        <label class="wide">Skills<input name="skills"></label>
+        <label class="wide">Resume / cover letter text<textarea name="resume" rows="5"></textarea></label>
+        <label class="wide">AI Provider
+          <select name="aiProvider">
+            <option value="groq">Groq (Free tier available)</option>
+            <option value="openai">OpenAI</option>
+            <option value="gemini">Google Gemini</option>
+          </select>
+        </label>
+        <label class="wide">API Key<input name="apiKey" type="password" placeholder="sk-..." required></label>
+      </div>
+      <button type="submit">Save profile</button><span id="saved"></span>
+    </form>
+  </main><script src="options.js"></script>
+</body></html>
